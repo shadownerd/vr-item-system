@@ -1,0 +1,18 @@
+using UnityEngine;
+
+namespace Sahan.Interaction
+{
+    /// <summary>
+    /// Class for handling #SCRIPTNAME# item
+    /// </summary>
+    public class #SCRIPTNAME# : BaseItem
+    {
+        /// <summary>
+        /// Triggered when the use key for this item is pressed
+        /// </summary>
+        public override void OnItemUseButtonPressed(ItemSlotType itemSlotType)
+        {
+            //Add logic for behaviour on item used
+        }
+    }
+}
